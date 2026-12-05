@@ -1,0 +1,9 @@
+name = "fake"
+description = "In-memory device for tests and as a minimal driver example."
+enabled = false  # not loaded by the hub unless explicitly requested
+risky = ["power.off"]
+
+[capabilities]
+power = ["on", "off"]
+volume = ["set", "up", "down"]
+media = ["play", "pause"]

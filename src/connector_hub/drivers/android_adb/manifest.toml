@@ -1,0 +1,15 @@
+name = "android_adb"
+description = "Android devices with network debugging: TVs, projectors and boxes (adb over TCP 5555), and phones or tablets paired through Wireless debugging."
+# "capability.action" entries that need args.confirm=true. Nothing here is irreversible:
+# power.off is standby, so the device stays wakeable over the network.
+risky = []
+
+[capabilities]
+power = ["on", "off", "sleep", "wake"]
+volume = ["set", "up", "down", "mute"]
+media = ["play", "pause", "toggle", "seek", "next", "previous", "stop"]
+navigate = ["up", "down", "left", "right", "ok", "back", "home", "menu"]
+apps = ["list", "open", "close"]
+text = ["type"]
+touch = ["tap", "long_press", "swipe"]  # only offered on devices with a touchscreen
+open = ["url", "search"]
