@@ -17,6 +17,12 @@ agent ──MCP──▶ hub ──▶ driver: android_adb ──▶ projector, 
                  └── ~/.connectors/devices.json   (identity, names, approval)
 ```
 
+## Demo
+
+<a href="https://github.com/SamarthY06/connectors/blob/main/docs/media/projector-voice-demo.mp4"><img src="docs/media/projector-voice-demo-poster.jpg" alt="Demo: controlling a projector by voice through the hub, opening YouTube, playing a song, pausing, opening Netflix" width="100%"></a>
+
+*Sound on: a projector controlled by voice. [OpenValet](https://github.com/SamarthY06/OpenValet) is the agent; it reaches the projector through this hub. "Open YouTube and play a song", pause, open Netflix, back to the home screen.*
+
 ## Quick start
 
 Requires Python 3.12+, [uv](https://docs.astral.sh/uv/), and for `android_adb` the Android
