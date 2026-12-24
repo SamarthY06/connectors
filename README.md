@@ -21,7 +21,7 @@ agent ──MCP──▶ hub ──▶ driver: android_adb ──▶ projector, 
 
 https://github.com/user-attachments/assets/c1c7072c-8d54-498f-97c7-fa164fd34aa8
 
-*Sound on: a projector controlled by voice. [OpenValet](https://github.com/SamarthY06/OpenValet) is the agent; it reaches the projector through this hub. "Open YouTube and play a song", pause, open Netflix, back to the home screen.*
+*Sound on: a projector controlled by voice. [OpenValet](https://github.com/SamarthY06/OpenValet) is the agent; it reaches the projector through this hub. "Open YouTube and play a song", pause, back to the home screen.*
 
 ## Quick start
 
